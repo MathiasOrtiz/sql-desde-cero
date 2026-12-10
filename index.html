@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SQL desde cero</title><meta name="description" content="Video, apuntes y ejercitario para aprender SQL sin saber informática.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#111;--mute:#5f5f5f;--line:#e3e3e3;--soft:#f4f4f4;--red:#d0262f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif}
+main,header>div{max-width:1080px;margin:auto;padding:0 max(4vw,16px)}
+header{border-bottom:6px solid var(--ink);padding:16px 0}
+.brand{font-stretch:125%;font-weight:800;font-size:22px}.brand b,h1 b{color:var(--red)}
+h1,h2{font-stretch:112%;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,58px)}h2{font-size:clamp(24px,3.4vw,32px)}
+.intro{padding:44px 0 34px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.intro p{font-size:19px;max-width:34em}
+section{border-top:2px solid var(--ink);padding:26px 0 40px;display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:0 14px;scroll-margin-top:10px}
+section>.n{font-stretch:125%;font-weight:800;font-size:52px;line-height:.9;color:var(--red)}
+section p{margin:8px 0 16px;max-width:42em}
+video{width:100%;display:block;background:#000;aspect-ratio:16/9;border:1px solid var(--line)}
+.btn{display:inline-block;font-weight:700;padding:12px 22px;background:var(--ink);color:#fff;text-decoration:none;border:2px solid var(--ink)}
+.btn:hover{background:#333}
+.ver{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:18px;align-items:stretch}
+.caps{position:relative}
+ol{list-style:none;margin:0;padding:0;position:absolute;inset:0;overflow-y:auto;border:1px solid var(--line)}
+ol button{font:inherit;font-size:15px;display:grid;grid-template-columns:4.2em minmax(0,1fr);width:100%;text-align:left;padding:9px 12px;min-height:44px;align-items:center;border:0;border-bottom:1px solid var(--line);background:#fff;color:inherit;cursor:pointer}
+ol button:hover{background:var(--soft)}ol button.on{background:var(--ink);color:#fff}
+ol .t{color:var(--mute);font-variant-numeric:tabular-nums}ol .on .t{color:#ccc}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media(max-width:760px){.intro,.ver{grid-template-columns:1fr}ol{position:static;max-height:300px}section{grid-template-columns:1fr}section>.n{margin-bottom:8px}}
+</style></head><body>
+<header><div class="brand"><b>SQL</b> desde cero</div></header>
+<main>
+<div class="intro"><div><h1>Aprendé <b>SQL</b> sin saber informática</h1>
+<p>Un video, unos apuntes y un ejercitario que van juntos, capítulo por capítulo. Empezá por el instructivo: en 4 minutos te cuenta cómo usarlos.</p></div>
+<video id="guia" controls preload="none" poster="img/instructivo.jpg" src="0_instructivo.mp4"></video></div>
+
+<section id="video"><div class="n">1</div><div><h2>Mirá un capítulo del video</h2>
+<p>Son 19 capítulos cortos. Tocá uno para ir directo. Al final de cada uno hay una pausa.</p>
+<div class="ver"><video id="v" controls preload="none" poster="img/video.jpg" src="1_video_sql_desde_cero.mp4"></video><div class="caps"><ol id="caps"><li><button data-s="0"><span class="t">0:00</span><span>Introducción</span></button></li><li><button data-s="72" id=cap-1><span class="t">1:12</span><span>1. Qué es una base de datos</span></button></li><li><button data-s="270" id=cap-2><span class="t">4:30</span><span>2. Tablas, filas y columnas</span></button></li><li><button data-s="497" id=cap-3><span class="t">8:17</span><span>3. Tipos de datos</span></button></li><li><button data-s="777" id=cap-4><span class="t">12:57</span><span>4. Tu primera consulta: SELECT</span></button></li><li><button data-s="991" id=cap-5><span class="t">16:31</span><span>5. Filtrar con WHERE</span></button></li><li><button data-s="1254" id=cap-6><span class="t">20:54</span><span>6. NULL: cuando no se sabe</span></button></li><li><button data-s="1466" id=cap-7><span class="t">24:26</span><span>7. Ordenar y quitar repetidos</span></button></li><li><button data-s="1640" id=cap-8><span class="t">27:20</span><span>8. Cálculos y funciones</span></button></li><li><button data-s="1872" id=cap-9><span class="t">31:12</span><span>9. Resumir: contar y agrupar</span></button></li><li><button data-s="2208" id=cap-10><span class="t">36:48</span><span>10. Llaves y relaciones</span></button></li><li><button data-s="2454" id=cap-11><span class="t">40:54</span><span>11. Unir tablas: JOIN</span></button></li><li><button data-s="2799" id=cap-12><span class="t">46:39</span><span>12. Subconsultas</span></button></li><li><button data-s="3058" id=cap-13><span class="t">50:58</span><span>13. Tres tablas y el máximo</span></button></li><li><button data-s="3473" id=cap-14><span class="t">57:53</span><span>14. Numerar y rankear</span></button></li><li><button data-s="3618" id=cap-15><span class="t">1:00:18</span><span>15. Cambiar datos y tablas</span></button></li><li><button data-s="3998" id=cap-16><span class="t">1:06:38</span><span>16. Vistas</span></button></li><li><button data-s="4118" id=cap-17><span class="t">1:08:38</span><span>17. Consultas rápidas</span></button></li><li><button data-s="4316" id=cap-18><span class="t">1:11:56</span><span>18. Programar en T-SQL</span></button></li><li><button data-s="4512" id=cap-19><span class="t">1:15:12</span><span>19. Traer y limpiar datos</span></button></li><li><button data-s="4686"><span class="t">1:18:06</span><span>Cierre</span></button></li></ol></div></div></div></section>
+
+<section id="apuntes"><div class="n">2</div><div><h2>Leé ese capítulo en los apuntes</h2>
+<p>Es lo mismo que dice el video, por escrito y con las mismas imágenes. Se puede imprimir.</p>
+<a class="btn" href="3_apuntes_sql_desde_cero.pdf" target="_blank" rel="noopener">Abrir los apuntes</a></div></section>
+
+<section id="ejercitario"><div class="n">3</div><div><h2>Hacé las preguntas del capítulo</h2>
+<p>Cinco preguntas fáciles por capítulo, con explicación. Cuando termines los 19, seguís ahí mismo con el nivel examen y el simulacro.</p>
+<a class="btn" href="2_ejercitario_sql.html">Abrir el ejercitario</a></div></section>
+</main>
+<script>
+const v = document.getElementById('v'), bs = [...document.querySelectorAll('#caps button')];
+const ir = b => { const s = +b.dataset.s; const ya = () => { v.currentTime = s; v.play().catch(() => {}); }; marcar(s); if (v.readyState) ya(); else { v.addEventListener('loadedmetadata', ya, {once: true}); v.load(); } };
+const marcar = t => { let a = null; bs.forEach(b => { if (+b.dataset.s <= t + .5) a = b; }); bs.forEach(b => b.classList.toggle('on', b === a)); };
+bs.forEach(b => b.onclick = () => ir(b));
+v.ontimeupdate = () => marcar(v.currentTime);
+const porHash = () => { const b = /^#cap-\d+$/.test(location.hash) && document.getElementById(location.hash.slice(1)); if (b) { document.getElementById('video').scrollIntoView(); ir(b); } };
+addEventListener('hashchange', porHash); porHash();
+</script></body></html>
