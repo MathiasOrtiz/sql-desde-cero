@@ -18,6 +18,10 @@ section{border-top:2px solid var(--ink);padding:26px 0 40px;display:grid;grid-te
 section>.n{font-stretch:125%;font-weight:800;font-size:52px;line-height:.9;color:var(--red)}
 section p{margin:8px 0 16px;max-width:42em}
 video{width:100%;display:block;background:#000;aspect-ratio:16/9;border:1px solid var(--line)}
+.primero{scroll-margin-top:12px}.primero video{border:4px solid var(--red)}
+.aviso{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--red);color:#fff;font-stretch:112%;font-weight:800;font-size:clamp(19px,2.3vw,24px);line-height:1.15;padding:12px 18px;text-transform:uppercase}
+.aviso svg{height:34px;flex:none}
+@media(prefers-reduced-motion:no-preference){.aviso svg{animation:baja 1.1s ease-in-out infinite alternate}@keyframes baja{from{transform:translateY(-4px)}to{transform:translateY(5px)}}}
 .btn{display:inline-block;font-weight:700;padding:12px 22px;background:var(--ink);color:#fff;text-decoration:none;border:2px solid var(--ink)}
 .btn:hover{background:#333}
 .ver{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:18px;align-items:stretch}
@@ -33,7 +37,8 @@ ol .t{color:var(--mute);font-variant-numeric:tabular-nums}ol .on .t{color:#ccc}
 <main>
 <div class="intro"><div><h1>Aprendé <b>SQL</b> sin saber informática</h1>
 <p>Un video, unos apuntes y un ejercitario que van juntos, capítulo por capítulo. Empezá por el instructivo: en 4 minutos te cuenta cómo usarlos.</p></div>
-<video id="guia" controls preload="none" poster="img/instructivo.jpg" src="0_instructivo.mp4"></video></div>
+<div class="primero" id="instructivo"><div class="aviso"><span>Mirá el instructivo primero</span><svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 2v24M3 17l9 10 9-10" fill="none" stroke="currentColor" stroke-width="4"/></svg></div>
+<video id="guia" controls preload="none" poster="img/instructivo.jpg" src="0_instructivo.mp4"></video></div></div>
 
 <section id="video"><div class="n">1</div><div><h2>Mirá un capítulo del video</h2>
 <p>Son 19 capítulos cortos. Tocá uno para ir directo. Al final de cada uno hay una pausa.</p>
