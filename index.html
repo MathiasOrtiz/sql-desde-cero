@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SQL desde cero</title><meta name="description" content="Video, apuntes y ejercitario para aprender SQL sin saber informática.">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root{color-scheme:light;--ink:#111;--mute:#5f5f5f;--line:#e3e3e3;--soft:#f4f4f4;--red:#d0262f}
 *{box-sizing:border-box;min-width:0}
@@ -25,13 +25,14 @@ video{width:100%;display:block;background:#000;aspect-ratio:16/9;border:1px soli
 .btn{display:inline-block;font-weight:700;padding:12px 22px;background:var(--ink);color:#fff;text-decoration:none;border:2px solid var(--ink)}
 .btn:hover{background:#333}
 .ver{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:18px;align-items:stretch}
-.caps{position:relative}
+.est{margin:8px 0 0;min-height:1.55em;font-size:15px;color:var(--mute)}.est button{font:inherit;font-weight:700;color:var(--red);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+.caps{position:relative;min-height:320px}
 ol{list-style:none;margin:0;padding:0;position:absolute;inset:0;overflow-y:auto;border:1px solid var(--line)}
 ol button{font:inherit;font-size:15px;display:grid;grid-template-columns:4.2em minmax(0,1fr);width:100%;text-align:left;padding:9px 12px;min-height:44px;align-items:center;border:0;border-bottom:1px solid var(--line);background:#fff;color:inherit;cursor:pointer}
 ol button:hover{background:var(--soft)}ol button.on{background:var(--ink);color:#fff}
 ol .t{color:var(--mute);font-variant-numeric:tabular-nums}ol .on .t{color:#ccc}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
-@media(max-width:760px){.intro,.ver{grid-template-columns:1fr}ol{position:static;max-height:300px}section{grid-template-columns:1fr}section>.n{margin-bottom:8px}}
+@media(max-width:760px){.intro,.ver{grid-template-columns:1fr}.caps{min-height:0}ol{position:static;max-height:300px}section{grid-template-columns:1fr}section>.n{margin-bottom:8px}}
 </style></head><body>
 <header><div class="brand"><b>SQL</b> desde cero</div></header>
 <main>
@@ -41,8 +42,8 @@ ol .t{color:var(--mute);font-variant-numeric:tabular-nums}ol .on .t{color:#ccc}
 <video id="guia" controls preload="none" poster="img/instructivo.jpg" src="0_instructivo.mp4"></video></div></div>
 
 <section id="video"><div class="n">1</div><div><h2>Mirá un capítulo del video</h2>
-<p>Son 19 capítulos cortos. Tocá uno para ir directo. Al final de cada uno hay una pausa.</p>
-<div class="ver"><video id="v" controls preload="none" poster="img/video.jpg" src="1_video_sql_desde_cero.mp4"></video><div class="caps"><ol id="caps"><li><button data-s="0"><span class="t">0:00</span><span>Introducción</span></button></li><li><button data-s="72" id=cap-1><span class="t">1:12</span><span>1. Qué es una base de datos</span></button></li><li><button data-s="270" id=cap-2><span class="t">4:30</span><span>2. Tablas, filas y columnas</span></button></li><li><button data-s="497" id=cap-3><span class="t">8:17</span><span>3. Tipos de datos</span></button></li><li><button data-s="777" id=cap-4><span class="t">12:57</span><span>4. Tu primera consulta: SELECT</span></button></li><li><button data-s="991" id=cap-5><span class="t">16:31</span><span>5. Filtrar con WHERE</span></button></li><li><button data-s="1254" id=cap-6><span class="t">20:54</span><span>6. NULL: cuando no se sabe</span></button></li><li><button data-s="1466" id=cap-7><span class="t">24:26</span><span>7. Ordenar y quitar repetidos</span></button></li><li><button data-s="1640" id=cap-8><span class="t">27:20</span><span>8. Cálculos y funciones</span></button></li><li><button data-s="1872" id=cap-9><span class="t">31:12</span><span>9. Resumir: contar y agrupar</span></button></li><li><button data-s="2208" id=cap-10><span class="t">36:48</span><span>10. Llaves y relaciones</span></button></li><li><button data-s="2454" id=cap-11><span class="t">40:54</span><span>11. Unir tablas: JOIN</span></button></li><li><button data-s="2799" id=cap-12><span class="t">46:39</span><span>12. Subconsultas</span></button></li><li><button data-s="3058" id=cap-13><span class="t">50:58</span><span>13. Tres tablas y el máximo</span></button></li><li><button data-s="3473" id=cap-14><span class="t">57:53</span><span>14. Numerar y rankear</span></button></li><li><button data-s="3618" id=cap-15><span class="t">1:00:18</span><span>15. Cambiar datos y tablas</span></button></li><li><button data-s="3998" id=cap-16><span class="t">1:06:38</span><span>16. Vistas</span></button></li><li><button data-s="4118" id=cap-17><span class="t">1:08:38</span><span>17. Consultas rápidas</span></button></li><li><button data-s="4316" id=cap-18><span class="t">1:11:56</span><span>18. Programar en T-SQL</span></button></li><li><button data-s="4512" id=cap-19><span class="t">1:15:12</span><span>19. Traer y limpiar datos</span></button></li><li><button data-s="4686"><span class="t">1:18:06</span><span>Cierre</span></button></li></ol></div></div></div></section>
+<p>Son 19 capítulos cortos. Tocá uno para verlo. Cuando termina, sigue solo con el próximo.</p>
+<div class="ver"><div><video id="v" controls playsinline preload="none" poster="img/video.jpg" src="video/cap_00.mp4"></video><p class="est" id="est" role="status"></p></div><div class="caps"><ol id="caps"><li><button data-f="video/cap_00.mp4"><span class="t">1:12</span><span>Introducción</span></button></li><li><button data-f="video/cap_01.mp4" id=cap-1><span class="t">3:18</span><span>1. Qué es una base de datos</span></button></li><li><button data-f="video/cap_02.mp4" id=cap-2><span class="t">3:47</span><span>2. Tablas, filas y columnas</span></button></li><li><button data-f="video/cap_03.mp4" id=cap-3><span class="t">4:40</span><span>3. Tipos de datos</span></button></li><li><button data-f="video/cap_04.mp4" id=cap-4><span class="t">3:34</span><span>4. Tu primera consulta: SELECT</span></button></li><li><button data-f="video/cap_05.mp4" id=cap-5><span class="t">4:23</span><span>5. Filtrar con WHERE</span></button></li><li><button data-f="video/cap_06.mp4" id=cap-6><span class="t">3:32</span><span>6. NULL: cuando no se sabe</span></button></li><li><button data-f="video/cap_07.mp4" id=cap-7><span class="t">2:54</span><span>7. Ordenar y quitar repetidos</span></button></li><li><button data-f="video/cap_08.mp4" id=cap-8><span class="t">3:52</span><span>8. Cálculos y funciones</span></button></li><li><button data-f="video/cap_09.mp4" id=cap-9><span class="t">5:36</span><span>9. Resumir: contar y agrupar</span></button></li><li><button data-f="video/cap_10.mp4" id=cap-10><span class="t">4:06</span><span>10. Llaves y relaciones</span></button></li><li><button data-f="video/cap_11.mp4" id=cap-11><span class="t">5:45</span><span>11. Unir tablas: JOIN</span></button></li><li><button data-f="video/cap_12.mp4" id=cap-12><span class="t">4:19</span><span>12. Subconsultas</span></button></li><li><button data-f="video/cap_13.mp4" id=cap-13><span class="t">6:55</span><span>13. Tres tablas y el máximo</span></button></li><li><button data-f="video/cap_14.mp4" id=cap-14><span class="t">2:25</span><span>14. Numerar y rankear</span></button></li><li><button data-f="video/cap_15.mp4" id=cap-15><span class="t">6:20</span><span>15. Cambiar datos y tablas</span></button></li><li><button data-f="video/cap_16.mp4" id=cap-16><span class="t">2:00</span><span>16. Vistas</span></button></li><li><button data-f="video/cap_17.mp4" id=cap-17><span class="t">3:18</span><span>17. Consultas rápidas</span></button></li><li><button data-f="video/cap_18.mp4" id=cap-18><span class="t">3:16</span><span>18. Programar en T-SQL</span></button></li><li><button data-f="video/cap_19.mp4" id=cap-19><span class="t">2:54</span><span>19. Traer y limpiar datos</span></button></li><li><button data-f="video/cap_20.mp4"><span class="t">1:43</span><span>Cierre</span></button></li></ol></div></div></div></section>
 
 <section id="apuntes"><div class="n">2</div><div><h2>Leé ese capítulo en los apuntes</h2>
 <p>Es lo mismo que dice el video, por escrito y con las mismas imágenes. Se puede imprimir.</p>
@@ -54,10 +55,16 @@ ol .t{color:var(--mute);font-variant-numeric:tabular-nums}ol .on .t{color:#ccc}
 </main>
 <script>
 const v = document.getElementById('v'), bs = [...document.querySelectorAll('#caps button')];
-const ir = b => { const s = +b.dataset.s; const ya = () => { v.currentTime = s; v.play().catch(() => {}); }; marcar(s); if (v.readyState) ya(); else { v.addEventListener('loadedmetadata', ya, {once: true}); v.load(); } };
-const marcar = t => { let a = null; bs.forEach(b => { if (+b.dataset.s <= t + .5) a = b; }); bs.forEach(b => b.classList.toggle('on', b === a)); };
-bs.forEach(b => b.onclick = () => ir(b));
-v.ontimeupdate = () => marcar(v.currentTime);
-const porHash = () => { const b = /^#cap-\d+$/.test(location.hash) && document.getElementById(location.hash.slice(1)); if (b) { document.getElementById('video').scrollIntoView(); ir(b); } };
+const est = document.getElementById('est'); let act = 0, quiere = false;
+const marcar = i => { act = i; bs.forEach((b, j) => b.classList.toggle('on', j === i)); const l = document.getElementById('caps'); l.scrollTop = bs[i].parentNode.offsetTop - 60; };
+const falla = () => { if (!quiere) return; est.innerHTML = 'El video no cargó: tu internet está lento. <button>Probar de nuevo</button>'; est.querySelector('button').onclick = () => ir(act); };
+const ir = i => { marcar(i); quiere = true; est.textContent = 'Cargando el capítulo…'; v.src = bs[i].dataset.f; const s = v.src; v.play().catch(e => { if (v.src === s && e.name !== 'NotAllowedError') falla(); else if (v.src === s) est.textContent = 'Tocá play para empezar.'; }); };
+bs.forEach((b, i) => b.onclick = () => ir(i));
+v.addEventListener('play', () => { quiere = true; marcar(act); if (v.readyState < 3) est.textContent = 'Cargando el capítulo…'; });
+v.addEventListener('waiting', () => est.textContent = 'Cargando… tu internet está un poco lento.');
+v.addEventListener('playing', () => est.textContent = '');
+v.addEventListener('error', falla);
+v.addEventListener('ended', () => { if (act + 1 < bs.length) ir(act + 1); });
+const porHash = () => { const b = /^#cap-\d+$/.test(location.hash) && document.getElementById(location.hash.slice(1)); if (b) { document.getElementById('video').scrollIntoView(); ir(bs.indexOf(b)); } };
 addEventListener('hashchange', porHash); porHash();
 </script></body></html>
